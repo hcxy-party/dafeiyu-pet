@@ -7,8 +7,8 @@ DeepSeek 娘 · 住在你手机里的小跟班。
 本仓库只做安装包镜像，主站挂了也能从这里下：
 
 - 最新 APK：见 [Releases](https://github.com/hcxy-party/dafeiyu-pet/releases)
-- 当前版本：v3.3.1（2026-11-29）
-- SHA-256：`556bde52f78b54730c3d7609db5b42039ec2ffc40f3957ed1f4a492dc75fe0b9`
+- 当前版本：v3.3.2（2026-11-29）
+- SHA-256：`dcedd17eb45b7780f25fc83e5cadab1c6ee9be42b75d7fdff8d7505014117df2`
 
 覆盖安装即可，不用卸载。聊天用自己的 DeepSeek Key，语音识别与留言服务在主站。
 
